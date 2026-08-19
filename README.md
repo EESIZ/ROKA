@@ -1,3 +1,18 @@
+# ROKA
+
+**ROKA** is an intent-transplanted command framework for controlling LLM agents and autonomous teams.
+
+It starts from a simple premise:
+
+> Observation belongs at the center.  
+> Judgment belongs at the edge.  
+> Intent must be replicated on both sides.
+
+Modern agent systems often fail in one of two ways. If the central controller keeps deciding every step, the system becomes slow, brittle, and micromanaged. If each agent is given autonomy without enough context, the system drifts into local optimization. ROKA is designed to bridge that gap by turning high-level intent into structured, executable command packages.
+
+## What ROKA Is
+
+ROKA is a runtime and protocol layer for agent orchestration. It defines how a commander, supervisor, or central planner should delegate work to LLM agents without losing strategic alignment.
 
 Each command carries three required layers:
 
